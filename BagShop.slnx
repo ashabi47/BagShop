@@ -1,0 +1,17 @@
+<Solution>
+  <Folder Name="/Application/">
+    <Project Path="BagShop.Application/BagShop.Application.csproj" />
+  </Folder>
+  <Folder Name="/Domain/">
+    <Project Path="BagShop.Domain/BagShop.Domain.csproj" />
+  </Folder>
+  <Folder Name="/InfraStracture/">
+    <Project Path="BagShop.Infrastracture/BagShop.Infrastracture.csproj" />
+  </Folder>
+  <Folder Name="/IOC/">
+    <Project Path="BagShop.IOC/BagShop.IOC.csproj" />
+  </Folder>
+  <Folder Name="/Presentation/">
+    <Project Path="BagShop.Web/BagShop.Web.csproj" Id="9ea8272f-e687-4b6a-9a9f-248eef11a089" />
+  </Folder>
+</Solution>
